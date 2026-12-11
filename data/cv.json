@@ -1,0 +1,113 @@
+{
+  "_nota": "Contenido de la web. Se regenera desde el CVN (FECYT) con scripts/cvn_import.py. Los campos marcados con \"verificar\": true se infirieron de fuentes públicas y hay que confirmarlos.",
+  "actualizado": "2026-12-11",
+  "persona": {
+    "nombre": "Jorge Borrell Méndez",
+    "titulo": "Dr.",
+    "lema": "Optimización, robótica colaborativa e inteligencia artificial aplicada a la industria",
+    "cargo": "Profesor adjunto",
+    "institucion": "Universidad Europea de Valencia · Escuela de Ciencias, Ingeniería y Diseño",
+    "bio": [
+      "Soy ingeniero y doctor en Estadística, Optimización y Matemática Aplicada por la Universidad Miguel Hernández de Elche. Mi tesis, un doctorado industrial con mención internacional, propuso modelos matemáticos para optimizar la secuencia de pick-and-place de un robot colaborativo bimanual en una línea de fabricación de calzado.",
+      "Hoy combino la docencia en ingeniería y ciencia de datos con una investigación centrada en llevar la optimización y la inteligencia artificial a problemas reales de la industria: robots que planifican mejor sus movimientos, procesos más rápidos y fábricas más flexibles."
+    ],
+    "foto": "",
+    "email": "jorge.borrell@universidadeuropea.es",
+    "enlaces": [
+      {"nombre": "ORCID", "url": "https://orcid.org/0000-0002-8445-8857"},
+      {"nombre": "LinkedIn", "url": "https://es.linkedin.com/in/jorge-borrell-m%C3%A9ndez"},
+      {"nombre": "Universidad Europea", "url": "https://universidadeuropea.com/profesores/jorge-borrell-mendez/"}
+    ]
+  },
+  "lineas": [
+    {
+      "titulo": "Optimización de robots colaborativos",
+      "texto": "Modelos de programación lineal entera y árboles de decisión para decidir en qué orden y con qué brazo un robot bimanual recoge y coloca piezas, reduciendo el tiempo de ciclo."
+    },
+    {
+      "titulo": "Planificación de trayectorias sin colisiones",
+      "texto": "Sistemas de planificación para robots de dos brazos que trabajan en un espacio compartido, buscando movimientos eficientes y seguros."
+    },
+    {
+      "titulo": "Robótica para la fabricación",
+      "texto": "Aplicaciones industriales concretas: pulido colaborativo de superficies de cuero, ensamblaje de calzado e impresión 3D con brazo robótico."
+    },
+    {
+      "titulo": "Inteligencia artificial aplicada",
+      "texto": "Uso de técnicas de IA y ciencia de datos para resolver problemas de ingeniería y de organización industrial."
+    }
+  ],
+  "publicaciones": [
+    {
+      "anio": 2025,
+      "titulo": "Trajectory planning system for bimanual robots: Achieving efficient collision-free manipulation",
+      "autores": "F. J. Martínez-Peral, J. Borrell Méndez, D. Mronga, J. V. Segura-Heras, C. Pérez-Vidal",
+      "revista": "Robotics and Autonomous Systems",
+      "detalle": "vol. 194",
+      "doi": "10.1016/j.robot.2025.105118",
+      "tipo": "Artículo",
+      "destacada": true
+    },
+    {
+      "anio": 2024,
+      "titulo": "Optimization of the pick-and-place sequence of a bimanual collaborative robot in an industrial production line",
+      "autores": "J. Borrell, C. Pérez-Vidal, J. V. Segura",
+      "revista": "The International Journal of Advanced Manufacturing Technology",
+      "detalle": "",
+      "doi": "10.1007/s00170-023-12922-9",
+      "tipo": "Artículo",
+      "destacada": true
+    },
+    {
+      "anio": 2024,
+      "titulo": "Development of a collaborative robotic system to polish leather surfaces",
+      "autores": "J. Borrell Méndez, A. González, C. Pérez-Vidal, J. E. Solanes, L. Gracia",
+      "revista": "International Journal of Computer Integrated Manufacturing",
+      "detalle": "",
+      "doi": "10.1080/0951192X.2023.2209874",
+      "tipo": "Artículo",
+      "destacada": false,
+      "verificar": true
+    },
+    {
+      "anio": 2020,
+      "titulo": "Robotic Pick-and-Place Time Optimization: Application to Footwear Production",
+      "autores": "J. Borrell Méndez, C. Pérez-Vidal, J. V. Segura Heras, J. J. Pérez-Hernández",
+      "revista": "IEEE Access",
+      "detalle": "vol. 8, pp. 209428–209440",
+      "doi": "10.1109/ACCESS.2020.3037145",
+      "tipo": "Artículo",
+      "destacada": true
+    }
+  ],
+  "proyectos": [
+    {
+      "titulo": "Pick-and-place con robot bimanual",
+      "texto": "Algoritmos para optimizar la manipulación con un robot colaborativo de dos brazos en la industria del calzado.",
+      "periodo": "UMH"
+    },
+    {
+      "titulo": "Impresión 3D robótica",
+      "texto": "Desarrollo de trayectorias para imprimir en 3D con un brazo robótico industrial.",
+      "periodo": "UMH"
+    }
+  ],
+  "noticias": [
+    {
+      "fecha": "2024-03",
+      "texto": "Defiendo mi tesis doctoral en la UMH: «Optimización de la secuencia de pick-and-place de un robot colaborativo bimanual en una línea de producción industrial».",
+      "url": "https://aquimediosdecomunicacion.com/2024/03/06/una-tesis-plantea-un-modelo-matematico-que-mejoraria-la-productividad-de-la-industria-del-calzado"
+    }
+  ],
+  "trayectoria": [
+    {"periodo": "Actualidad", "puesto": "Profesor adjunto", "lugar": "Universidad Europea de Valencia", "texto": "Grados de Ingeniería de Organización Industrial y Ciencia de Datos.", "verificar": true},
+    {"periodo": "2025–2026", "puesto": "Profesor", "lugar": "UNIR", "texto": "Docencia y dirección de Trabajos Fin de Máster."},
+    {"periodo": "2024–2026", "puesto": "Profesor", "lugar": "Colegio Calasancio"},
+    {"periodo": "2017–2024", "puesto": "Investigador", "lugar": "Universidad Miguel Hernández de Elche", "texto": "Aplicaciones de robótica industrial y optimización de algoritmos."}
+  ],
+  "formacion": [
+    {"periodo": "2019–2024", "titulo": "Doctorado en Estadística, Optimización y Matemática Aplicada", "lugar": "Universidad Miguel Hernández de Elche", "texto": "Doctorado industrial con mención internacional."},
+    {"periodo": "", "titulo": "Máster en Ingeniería Industrial", "lugar": "", "verificar": true},
+    {"periodo": "", "titulo": "Grado en Ingeniería Electrónica y Automática Industrial", "lugar": "", "verificar": true}
+  ]
+}
