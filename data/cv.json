@@ -4,12 +4,12 @@
   "persona": {
     "nombre": "Jorge Borrell Méndez",
     "titulo": "Dr.",
-    "lema": "Optimización, robótica colaborativa e inteligencia artificial aplicada a la industria",
+    "lema": "Inteligencia artificial aplicada a la robótica y a los sistemas de inversión",
     "cargo": "Profesor adjunto",
     "institucion": "Universidad Europea de Valencia · Escuela de Ciencias, Ingeniería y Diseño",
     "bio": [
       "Soy ingeniero y doctor en Estadística, Optimización y Matemática Aplicada por la Universidad Miguel Hernández de Elche. Mi tesis, un doctorado industrial con mención internacional, propuso modelos matemáticos para optimizar la secuencia de pick-and-place de un robot colaborativo bimanual en una línea de fabricación de calzado.",
-      "Hoy combino la docencia en ingeniería y ciencia de datos con una investigación centrada en llevar la optimización y la inteligencia artificial a problemas reales de la industria: robots que planifican mejor sus movimientos, procesos más rápidos y fábricas más flexibles."
+      "Hoy combino la docencia en ingeniería y ciencia de datos con dos líneas de investigación: la inteligencia artificial aplicada a la robótica y la inteligencia artificial aplicada a los sistemas de inversión."
     ],
     "foto": "",
     "email": "jorge.borrell@universidadeuropea.es",
@@ -30,20 +30,12 @@
   },
   "lineas": [
     {
-      "titulo": "Optimización de robots colaborativos",
-      "texto": "Modelos de programación lineal entera y árboles de decisión para decidir en qué orden y con qué brazo un robot bimanual recoge y coloca piezas, reduciendo el tiempo de ciclo."
+      "titulo": "IA aplicada a la robótica",
+      "texto": "Técnicas de inteligencia artificial y optimización para que los robots industriales planifiquen mejor sus tareas y movimientos: secuencias de pick-and-place, trayectorias sin colisiones en robots bimanuales y colaboración humano-robot."
     },
     {
-      "titulo": "Planificación de trayectorias sin colisiones",
-      "texto": "Sistemas de planificación para robots de dos brazos que trabajan en un espacio compartido, buscando movimientos eficientes y seguros."
-    },
-    {
-      "titulo": "Robótica para la fabricación",
-      "texto": "Aplicaciones industriales concretas: pulido colaborativo de superficies de cuero, ensamblaje de calzado e impresión 3D con brazo robótico."
-    },
-    {
-      "titulo": "Inteligencia artificial aplicada",
-      "texto": "Uso de técnicas de IA y ciencia de datos para resolver problemas de ingeniería y de organización industrial."
+      "titulo": "IA aplicada a sistemas de inversión",
+      "texto": "Modelos de inteligencia artificial y ciencia de datos aplicados al diseño y la evaluación de sistemas de inversión."
     }
   ],
   "publicaciones": [
