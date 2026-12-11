@@ -14,9 +14,18 @@
     "foto": "",
     "email": "jorge.borrell@universidadeuropea.es",
     "enlaces": [
-      {"nombre": "ORCID", "url": "https://orcid.org/0000-0002-8445-8857"},
-      {"nombre": "LinkedIn", "url": "https://es.linkedin.com/in/jorge-borrell-m%C3%A9ndez"},
-      {"nombre": "Universidad Europea", "url": "https://universidadeuropea.com/profesores/jorge-borrell-mendez/"}
+      {
+        "nombre": "ORCID",
+        "url": "https://orcid.org/0000-0002-8445-8857"
+      },
+      {
+        "nombre": "LinkedIn",
+        "url": "https://es.linkedin.com/in/jorge-borrell-m%C3%A9ndez"
+      },
+      {
+        "nombre": "Universidad Europea",
+        "url": "https://universidadeuropea.com/profesores/jorge-borrell-mendez/"
+      }
     ]
   },
   "lineas": [
@@ -51,7 +60,7 @@
     {
       "anio": 2024,
       "titulo": "Optimization of the pick-and-place sequence of a bimanual collaborative robot in an industrial production line",
-      "autores": "J. Borrell, C. Pérez-Vidal, J. V. Segura",
+      "autores": "J. Borrell Méndez, C. Pérez-Vidal, J. V. Segura",
       "revista": "The International Journal of Advanced Manufacturing Technology",
       "detalle": "",
       "doi": "10.1007/s00170-023-12922-9",
@@ -60,14 +69,49 @@
     },
     {
       "anio": 2024,
+      "titulo": "Manipulation order optimization in industrial pick-and-place operations: application to textile and leather industry",
+      "autores": "F. J. Martínez-Peral, H. Migallón, J. Borrell Méndez, M. Martínez-Rach, C. Pérez-Vidal",
+      "revista": "The International Journal of Advanced Manufacturing Technology",
+      "detalle": "",
+      "doi": "10.1007/s00170-024-13436-8",
+      "tipo": "Artículo"
+    },
+    {
+      "anio": 2024,
+      "titulo": "Development of a Tool to Manipulate Flexible Pieces in the Industry: Hardware and Software",
+      "autores": "F. J. Martínez-Peral, J. Borrell Méndez, J. V. Segura, C. Pérez-Vidal",
+      "revista": "Actuators",
+      "detalle": "",
+      "doi": "10.3390/act13040149",
+      "tipo": "Artículo"
+    },
+    {
+      "anio": 2023,
       "titulo": "Development of a collaborative robotic system to polish leather surfaces",
-      "autores": "J. Borrell Méndez, A. González, C. Pérez-Vidal, J. E. Solanes, L. Gracia",
+      "autores": "A. González, C. Pérez-Vidal, J. Borrell Méndez, J. E. Solanes, L. Gracia",
       "revista": "International Journal of Computer Integrated Manufacturing",
       "detalle": "",
       "doi": "10.1080/0951192X.2023.2209874",
+      "tipo": "Artículo"
+    },
+    {
+      "anio": 2023,
+      "titulo": "Cooperative human–robot polishing for the task of patina growing on high-quality leather shoes",
+      "autores": "J. Borrell Méndez, A. González, C. Pérez-Vidal, L. Gracia, J. E. Solanes",
+      "revista": "The International Journal of Advanced Manufacturing Technology",
+      "detalle": "",
+      "doi": "10.1007/s00170-022-10620-6",
       "tipo": "Artículo",
-      "destacada": false,
-      "verificar": true
+      "destacada": true
+    },
+    {
+      "anio": 2021,
+      "titulo": "Conceptual and Preliminary Design of a Shoe Manufacturing Plant",
+      "autores": "J. Borrell Méndez, D. Cremades, F. Nicolás, C. Pérez-Vidal, J. V. Segura",
+      "revista": "Applied Sciences",
+      "detalle": "",
+      "doi": "10.3390/app112211055",
+      "tipo": "Artículo"
     },
     {
       "anio": 2020,
@@ -78,6 +122,24 @@
       "doi": "10.1109/ACCESS.2020.3037145",
       "tipo": "Artículo",
       "destacada": true
+    },
+    {
+      "anio": 2017,
+      "titulo": "Comparative Study of SiC Transistors for Active Current Limitation in S3R",
+      "autores": "D. Marroquí, J. Borrell Méndez, R. Gutiérrez, J. M. Blanes, A. Garrigós, E. Maset",
+      "revista": "Elektronika ir Elektrotechnika",
+      "detalle": "",
+      "doi": "10.5755/j01.eie.23.5.19243",
+      "tipo": "Artículo"
+    },
+    {
+      "anio": 2017,
+      "titulo": "Silicon Carbide and Magnetorresistive Technologies for Solid State Power Controllers",
+      "autores": "A. Garrigós, J. M. Blanes, R. Gutiérrez, J. Borrell Méndez, E. Maset, D. Ramírez, S. Cardoso",
+      "revista": "E3S Web of Conferences",
+      "detalle": "",
+      "doi": "10.1051/e3sconf/20171612004",
+      "tipo": "Congreso"
     }
   ],
   "proyectos": [
@@ -100,14 +162,49 @@
     }
   ],
   "trayectoria": [
-    {"periodo": "Actualidad", "puesto": "Profesor adjunto", "lugar": "Universidad Europea de Valencia", "texto": "Grados de Ingeniería de Organización Industrial y Ciencia de Datos.", "verificar": true},
-    {"periodo": "2025–2026", "puesto": "Profesor", "lugar": "UNIR", "texto": "Docencia y dirección de Trabajos Fin de Máster."},
-    {"periodo": "2024–2026", "puesto": "Profesor", "lugar": "Colegio Calasancio"},
-    {"periodo": "2017–2024", "puesto": "Investigador", "lugar": "Universidad Miguel Hernández de Elche", "texto": "Aplicaciones de robótica industrial y optimización de algoritmos."}
+    {
+      "periodo": "Actualidad",
+      "puesto": "Profesor adjunto",
+      "lugar": "Universidad Europea de Valencia",
+      "texto": "Grados de Ingeniería de Organización Industrial y Ciencia de Datos.",
+      "verificar": true
+    },
+    {
+      "periodo": "2025–2026",
+      "puesto": "Profesor",
+      "lugar": "UNIR",
+      "texto": "Docencia y dirección de Trabajos Fin de Máster."
+    },
+    {
+      "periodo": "2024–2026",
+      "puesto": "Profesor",
+      "lugar": "Colegio Calasancio"
+    },
+    {
+      "periodo": "2017–2024",
+      "puesto": "Investigador",
+      "lugar": "Universidad Miguel Hernández de Elche",
+      "texto": "Aplicaciones de robótica industrial y optimización de algoritmos."
+    }
   ],
   "formacion": [
-    {"periodo": "2019–2024", "titulo": "Doctorado en Estadística, Optimización y Matemática Aplicada", "lugar": "Universidad Miguel Hernández de Elche", "texto": "Doctorado industrial con mención internacional."},
-    {"periodo": "", "titulo": "Máster en Ingeniería Industrial", "lugar": "", "verificar": true},
-    {"periodo": "", "titulo": "Grado en Ingeniería Electrónica y Automática Industrial", "lugar": "", "verificar": true}
+    {
+      "periodo": "2019–2024",
+      "titulo": "Doctorado en Estadística, Optimización y Matemática Aplicada",
+      "lugar": "Universidad Miguel Hernández de Elche",
+      "texto": "Doctorado industrial con mención internacional."
+    },
+    {
+      "periodo": "",
+      "titulo": "Máster en Ingeniería Industrial",
+      "lugar": "",
+      "verificar": true
+    },
+    {
+      "periodo": "",
+      "titulo": "Grado en Ingeniería Electrónica y Automática Industrial",
+      "lugar": "",
+      "verificar": true
+    }
   ]
 }
